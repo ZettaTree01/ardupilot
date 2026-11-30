@@ -1,0 +1,3 @@
+# Enable MSP DisplayPort OSD on SERIAL2 (DJI O3/O4 connector) in addition to
+# the onboard analog OSD enabled by HAL_OSD_TYPE_DEFAULT in hwdef.dat.
+OSD_TYPE2 5
